@@ -1,0 +1,53 @@
+body{
+    background:url("tree.jpeg");
+}
+form{
+    width: 500px;
+    margin: 250px auto;
+    background-color: rgba(0,0,0,0.5);
+    color: aliceblue;
+    padding:10px 20px 30px;
+    font-size: 30px;
+   font-size: 1.5em;
+   border-radius: 10px;
+
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#alin{
+    text-align:center;
+}
+.hi{
+    display: block;
+}
+.input{
+    width: 100%;
+    font-size: 1.2em;
+    border-radius: 10px;
+    text-shadow: 20px blue;
+    padding:10px 10px;
+    box-sizing: border-box;
+    margin:5px 0px 15px;
+}
+input:focus{
+    background-color: brown;
+}
+.sub{
+    
+    background-color:brown;
+    color: black;
+    font-size: 30px;
+    margin-top: 20px;
+    padding:10px;
+    border-radius: 10px;
+    border:1px solid gray;
+    box-shadow: 2px;
+}
+.sube{
+    text-align:center;
+}
+#radio{
+    margin: 20px;
+    text-align:center;
+    accent-color:red;
+    transform:scale(1.7);
+}
